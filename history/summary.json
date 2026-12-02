@@ -129,7 +129,7 @@
     "uptime": "97.84%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "73.95%",
+    "uptimeMonth": "73.94%",
     "uptimeYear": "97.83%",
     "time": 3373,
     "timeDay": 3666,
@@ -144,7 +144,7 @@
       "2026-11-14": 226,
       "2026-11-15": 237,
       "2026-11-16": 66,
-      "2026-12-02": 1236,
+      "2026-12-02": 1241,
       "2026-12-01": 1440,
       "2026-11-30": 1440,
       "2026-11-29": 1440,
@@ -496,9 +496,9 @@
     "slug": "luxembourg-website",
     "status": "up",
     "uptime": "94.72%",
-    "uptimeDay": "20.71%",
-    "uptimeWeek": "88.26%",
-    "uptimeMonth": "96.52%",
+    "uptimeDay": "20.44%",
+    "uptimeWeek": "88.22%",
+    "uptimeMonth": "96.51%",
     "uptimeYear": "94.70%",
     "time": 3182,
     "timeDay": 2460,
@@ -576,7 +576,7 @@
       "2026-11-17": 6,
       "2026-11-29": 29,
       "2026-11-30": 13,
-      "2026-12-02": 1142
+      "2026-12-02": 1146
     }
   },
   {
@@ -609,17 +609,17 @@
     "url": "https://lyrawellbeing.com.mx",
     "icon": "https://icons.duckduckgo.com/ip3/lyrawellbeing.com.mx.ico",
     "slug": "mexico-website",
-    "status": "degraded",
+    "status": "up",
     "uptime": "98.99%",
-    "uptimeDay": "99.62%",
-    "uptimeWeek": "99.95%",
-    "uptimeMonth": "99.98%",
+    "uptimeDay": "99.45%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.97%",
     "uptimeYear": "98.98%",
     "time": 1583,
-    "timeDay": 13341,
-    "timeWeek": 4492,
-    "timeMonth": 3728,
-    "timeYear": 1604,
+    "timeDay": 9329,
+    "timeWeek": 4138,
+    "timeMonth": 3658,
+    "timeYear": 1603,
     "dailyMinutesDown": {
       "2025-12-12": 153,
       "2026-02-04": 68,
@@ -628,7 +628,7 @@
       "2026-09-12": 1440,
       "2026-09-11": 1427,
       "2026-11-15": 4,
-      "2026-12-02": 5
+      "2026-12-02": 8
     }
   },
   {
@@ -705,10 +705,10 @@
     "icon": "https://icons.duckduckgo.com/ip3/lyrawellbeing.ch.ico",
     "slug": "schweiz-website",
     "status": "up",
-    "uptime": "99.34%",
+    "uptime": "99.33%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "80.36%",
-    "uptimeMonth": "91.32%",
+    "uptimeWeek": "80.32%",
+    "uptimeMonth": "91.31%",
     "uptimeYear": "99.28%",
     "time": 4040,
     "timeDay": 3522,
@@ -726,7 +726,7 @@
       "2026-11-24": 112,
       "2026-11-26": 160,
       "2026-11-27": 3,
-      "2026-12-02": 1238,
+      "2026-12-02": 1242,
       "2026-12-01": 578
     }
   },
@@ -737,10 +737,10 @@
     "slug": "singapore-website",
     "status": "up",
     "uptime": "99.86%",
-    "uptimeDay": "50.81%",
-    "uptimeWeek": "92.97%",
-    "uptimeMonth": "98.33%",
-    "uptimeYear": "99.86%",
+    "uptimeDay": "50.56%",
+    "uptimeWeek": "92.94%",
+    "uptimeMonth": "98.32%",
+    "uptimeYear": "99.85%",
     "time": 2104,
     "timeDay": 1816,
     "timeWeek": 1860,
@@ -752,7 +752,7 @@
       "2026-11-16": 8,
       "2026-11-21": 5,
       "2026-11-25": 4,
-      "2026-12-02": 708
+      "2026-12-02": 712
     }
   },
   {
