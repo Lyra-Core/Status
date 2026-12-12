@@ -127,17 +127,17 @@
     "url": "https://lyrawellbeing.ar",
     "icon": "https://icons.duckduckgo.com/ip3/lyrawellbeing.ar.ico",
     "slug": "argentina-website",
-    "status": "degraded",
+    "status": "up",
     "uptime": "96.99%",
-    "uptimeDay": "99.09%",
-    "uptimeWeek": "93.97%",
+    "uptimeDay": "98.96%",
+    "uptimeWeek": "93.98%",
     "uptimeMonth": "63.42%",
     "uptimeYear": "96.89%",
-    "time": 3378,
-    "timeDay": 6997,
-    "timeWeek": 4262,
-    "timeMonth": 3605,
-    "timeYear": 3379,
+    "time": 3379,
+    "timeDay": 6319,
+    "timeWeek": 4309,
+    "timeMonth": 3612,
+    "timeYear": 3380,
     "dailyMinutesDown": {
       "2026-11-10": 22,
       "2026-11-12": 291,
@@ -158,7 +158,7 @@
       "2026-11-26": 1440,
       "2026-11-25": 485,
       "2026-12-08": 13,
-      "2026-12-12": 13
+      "2026-12-12": 15
     }
   },
   {
@@ -278,12 +278,12 @@
     "slug": "germany-website",
     "status": "up",
     "uptime": "98.65%",
-    "uptimeDay": "0.05%",
-    "uptimeWeek": "85.65%",
+    "uptimeDay": "0.00%",
+    "uptimeWeek": "85.63%",
     "uptimeMonth": "95.71%",
     "uptimeYear": "98.49%",
     "time": 3182,
-    "timeDay": 19752,
+    "timeDay": 2049,
     "timeWeek": 8915,
     "timeMonth": 5186,
     "timeYear": 3249,
@@ -335,7 +335,7 @@
       "2026-11-30": 36,
       "2026-12-03": 19,
       "2026-12-11": 138,
-      "2026-12-12": 1308
+      "2026-12-12": 1311
     }
   },
   {
@@ -727,15 +727,15 @@
     "url": "https://lyrawellbeing.ch",
     "icon": "https://icons.duckduckgo.com/ip3/lyrawellbeing.ch.ico",
     "slug": "schweiz-website",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.04%",
-    "uptimeDay": "99.90%",
-    "uptimeWeek": "91.42%",
+    "uptimeDay": "99.81%",
+    "uptimeWeek": "91.40%",
     "uptimeMonth": "87.20%",
     "uptimeYear": "98.93%",
-    "time": 4361,
-    "timeDay": 21409,
-    "timeWeek": 13013,
+    "time": 4352,
+    "timeDay": 15232,
+    "timeWeek": 12866,
     "timeMonth": 7561,
     "timeYear": 4329,
     "dailyMinutesDown": {
@@ -756,7 +756,7 @@
       "2026-12-07": 233,
       "2026-12-09": 3,
       "2026-12-11": 347,
-      "2026-12-12": 1
+      "2026-12-12": 3
     }
   },
   {
@@ -768,7 +768,7 @@
     "uptime": "97.19%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "65.30%",
+    "uptimeMonth": "65.29%",
     "uptimeYear": "97.10%",
     "time": 2103,
     "timeDay": 1870,
@@ -781,7 +781,7 @@
       "2026-11-16": 8,
       "2026-11-21": 5,
       "2026-11-25": 4,
-      "2026-12-12": 1309,
+      "2026-12-12": 1312,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
