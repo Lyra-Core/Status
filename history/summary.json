@@ -62,10 +62,10 @@
     "slug": "schweiz-chat",
     "status": "down",
     "uptime": "99.87%",
-    "uptimeDay": "81.65%",
-    "uptimeWeek": "97.38%",
-    "uptimeMonth": "99.34%",
-    "uptimeYear": "99.87%",
+    "uptimeDay": "81.45%",
+    "uptimeWeek": "97.35%",
+    "uptimeMonth": "99.33%",
+    "uptimeYear": "99.86%",
     "time": 2482,
     "timeDay": 2623,
     "timeWeek": 2436,
@@ -89,7 +89,7 @@
       "2026-11-18": 9,
       "2026-11-19": 4,
       "2026-12-02": 14,
-      "2026-12-12": 264
+      "2026-12-12": 267
     }
   },
   {
@@ -130,7 +130,7 @@
     "status": "up",
     "uptime": "96.98%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "84.10%",
+    "uptimeWeek": "84.12%",
     "uptimeMonth": "62.91%",
     "uptimeYear": "96.89%",
     "time": 3375,
@@ -251,14 +251,14 @@
     "slug": "france-website",
     "status": "down",
     "uptime": "99.77%",
-    "uptimeDay": "81.65%",
-    "uptimeWeek": "97.35%",
+    "uptimeDay": "81.45%",
+    "uptimeWeek": "97.32%",
     "uptimeMonth": "96.99%",
     "uptimeYear": "99.75%",
     "time": 3067,
     "timeDay": 3520,
     "timeWeek": 3180,
-    "timeMonth": 3368,
+    "timeMonth": 3369,
     "timeYear": 3092,
     "dailyMinutesDown": {
       "2026-11-14": 339,
@@ -268,7 +268,7 @@
       "2026-11-29": 14,
       "2026-12-04": 9,
       "2026-12-05": 3,
-      "2026-12-12": 264
+      "2026-12-12": 267
     }
   },
   {
@@ -278,9 +278,9 @@
     "slug": "germany-website",
     "status": "up",
     "uptime": "98.82%",
-    "uptimeDay": "69.58%",
-    "uptimeWeek": "95.65%",
-    "uptimeMonth": "98.02%",
+    "uptimeDay": "69.39%",
+    "uptimeWeek": "95.63%",
+    "uptimeMonth": "98.01%",
     "uptimeYear": "98.69%",
     "time": 3182,
     "timeDay": 17122,
@@ -335,7 +335,7 @@
       "2026-11-30": 36,
       "2026-12-03": 19,
       "2026-12-11": 138,
-      "2026-12-12": 300
+      "2026-12-12": 303
     }
   },
   {
@@ -420,12 +420,12 @@
     "status": "up",
     "uptime": "99.64%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "98.37%",
+    "uptimeWeek": "98.40%",
     "uptimeMonth": "99.13%",
     "uptimeYear": "99.63%",
     "time": 3402,
     "timeDay": 7065,
-    "timeWeek": 8375,
+    "timeWeek": 8207,
     "timeMonth": 7265,
     "timeYear": 3417,
     "dailyMinutesDown": {
@@ -514,17 +514,17 @@
     "url": "https://lyrawellbeing.lu",
     "icon": "https://icons.duckduckgo.com/ip3/lyrawellbeing.lu.ico",
     "slug": "luxembourg-website",
-    "status": "degraded",
+    "status": "up",
     "uptime": "94.72%",
-    "uptimeDay": "99.31%",
-    "uptimeWeek": "99.80%",
-    "uptimeMonth": "94.95%",
+    "uptimeDay": "99.20%",
+    "uptimeWeek": "99.78%",
+    "uptimeMonth": "94.94%",
     "uptimeYear": "94.57%",
-    "time": 3352,
-    "timeDay": 22756,
-    "timeWeek": 9655,
-    "timeMonth": 5331,
-    "timeYear": 3373,
+    "time": 3351,
+    "timeDay": 18650,
+    "timeWeek": 9083,
+    "timeMonth": 5300,
+    "timeYear": 3372,
     "dailyMinutesDown": {
       "2025-12-14": 280,
       "2025-12-13": 43,
@@ -600,7 +600,7 @@
       "2026-12-02": 1344,
       "2026-12-08": 10,
       "2026-12-11": 9,
-      "2026-12-12": 1
+      "2026-12-12": 3
     }
   },
   {
@@ -736,7 +736,7 @@
     "time": 4348,
     "timeDay": 9414,
     "timeWeek": 14354,
-    "timeMonth": 7064,
+    "timeMonth": 7072,
     "timeYear": 4317,
     "dailyMinutesDown": {
       "2026-11-15": 104,
@@ -767,7 +767,7 @@
     "uptime": "97.37%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "67.60%",
+    "uptimeMonth": "67.59%",
     "uptimeYear": "97.29%",
     "time": 2103,
     "timeDay": 1870,
@@ -780,7 +780,7 @@
       "2026-11-16": 8,
       "2026-11-21": 5,
       "2026-11-25": 4,
-      "2026-12-12": 301,
+      "2026-12-12": 303,
       "2026-12-11": 1440,
       "2026-12-10": 1440,
       "2026-12-09": 1440,
