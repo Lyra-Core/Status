@@ -13,7 +13,7 @@
     "time": 260,
     "timeDay": 162,
     "timeWeek": 252,
-    "timeMonth": 245,
+    "timeMonth": 248,
     "timeYear": 265,
     "dailyMinutesDown": {}
   },
@@ -31,7 +31,7 @@
     "time": 572,
     "timeDay": 416,
     "timeWeek": 575,
-    "timeMonth": 558,
+    "timeMonth": 564,
     "timeYear": 576,
     "dailyMinutesDown": {
       "2026-03-09": 22
@@ -51,7 +51,7 @@
     "time": 690,
     "timeDay": 511,
     "timeWeek": 952,
-    "timeMonth": 760,
+    "timeMonth": 769,
     "timeYear": 692,
     "dailyMinutesDown": {}
   },
@@ -69,7 +69,7 @@
     "time": 2480,
     "timeDay": 1958,
     "timeWeek": 2465,
-    "timeMonth": 3699,
+    "timeMonth": 3698,
     "timeYear": 2509,
     "dailyMinutesDown": {
       "2026-01-15": 39,
@@ -106,7 +106,7 @@
     "time": 1457,
     "timeDay": 899,
     "timeWeek": 1201,
-    "timeMonth": 1652,
+    "timeMonth": 1674,
     "timeYear": 1464,
     "dailyMinutesDown": {
       "2026-02-12": 18,
@@ -136,7 +136,7 @@
     "time": 3379,
     "timeDay": 3674,
     "timeWeek": 4207,
-    "timeMonth": 4019,
+    "timeMonth": 4011,
     "timeYear": 3383,
     "dailyMinutesDown": {
       "2026-11-12": 291,
@@ -175,7 +175,7 @@
     "time": 288,
     "timeDay": 144,
     "timeWeek": 262,
-    "timeMonth": 321,
+    "timeMonth": 326,
     "timeYear": 291,
     "dailyMinutesDown": {}
   },
@@ -193,7 +193,7 @@
     "time": 1333,
     "timeDay": 1067,
     "timeWeek": 1353,
-    "timeMonth": 1272,
+    "timeMonth": 1279,
     "timeYear": 1337,
     "dailyMinutesDown": {
       "2026-01-08": 84,
@@ -219,7 +219,7 @@
     "time": 550,
     "timeDay": 545,
     "timeWeek": 662,
-    "timeMonth": 631,
+    "timeMonth": 636,
     "timeYear": 566,
     "dailyMinutesDown": {
       "2026-01-06": 657,
@@ -249,17 +249,17 @@
     "url": "https://lyrawellbeing.fr",
     "icon": "https://icons.duckduckgo.com/ip3/lyrawellbeing.fr.ico",
     "slug": "france-website",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.73%",
-    "uptimeDay": "98.73%",
-    "uptimeWeek": "94.07%",
-    "uptimeMonth": "98.57%",
+    "uptimeDay": "97.63%",
+    "uptimeWeek": "93.91%",
+    "uptimeMonth": "98.54%",
     "uptimeYear": "99.69%",
     "time": 3117,
-    "timeDay": 20849,
-    "timeWeek": 8927,
-    "timeMonth": 6827,
-    "timeYear": 3145,
+    "timeDay": 17419,
+    "timeWeek": 8652,
+    "timeMonth": 6838,
+    "timeYear": 3146,
     "dailyMinutesDown": {
       "2026-11-14": 295,
       "2026-11-15": 477,
@@ -270,7 +270,7 @@
       "2026-12-05": 3,
       "2026-12-12": 579,
       "2026-12-15": 17,
-      "2026-12-16": 1
+      "2026-12-16": 17
     }
   },
   {
@@ -279,15 +279,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/lyrawellbeing.de.ico",
     "slug": "germany-website",
     "status": "up",
-    "uptime": "97.84%",
+    "uptime": "97.83%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "37.31%",
-    "uptimeMonth": "85.27%",
-    "uptimeYear": "97.57%",
+    "uptimeWeek": "37.15%",
+    "uptimeMonth": "85.23%",
+    "uptimeYear": "97.56%",
     "time": 3174,
     "timeDay": 1989,
     "timeWeek": 8368,
-    "timeMonth": 5879,
+    "timeMonth": 5963,
     "timeYear": 3246,
     "dailyMinutesDown": {
       "2026-01-29": 20,
@@ -337,7 +337,7 @@
       "2026-11-30": 36,
       "2026-12-03": 19,
       "2026-12-11": 138,
-      "2026-12-16": 421,
+      "2026-12-16": 438,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -358,7 +358,7 @@
     "time": 1161,
     "timeDay": 1108,
     "timeWeek": 1256,
-    "timeMonth": 1218,
+    "timeMonth": 1219,
     "timeYear": 1162,
     "dailyMinutesDown": {
       "2026-01-23": 16,
@@ -381,7 +381,7 @@
     "time": 1455,
     "timeDay": 1146,
     "timeWeek": 1245,
-    "timeMonth": 1209,
+    "timeMonth": 1214,
     "timeYear": 1487,
     "dailyMinutesDown": {
       "2026-06-29": 52,
@@ -407,7 +407,7 @@
     "time": 1392,
     "timeDay": 3448,
     "timeWeek": 1994,
-    "timeMonth": 2000,
+    "timeMonth": 2025,
     "timeYear": 1423,
     "dailyMinutesDown": {
       "2026-02-04": 18,
@@ -433,7 +433,7 @@
     "time": 3602,
     "timeDay": 1873,
     "timeWeek": 8310,
-    "timeMonth": 8178,
+    "timeMonth": 8237,
     "timeYear": 3630,
     "dailyMinutesDown": {
       "2026-01-15": 20,
@@ -498,7 +498,7 @@
     "time": 945,
     "timeDay": 760,
     "timeWeek": 1565,
-    "timeMonth": 1752,
+    "timeMonth": 1770,
     "timeYear": 962,
     "dailyMinutesDown": {
       "2026-02-05": 20,
@@ -532,7 +532,7 @@
     "time": 3348,
     "timeDay": 2574,
     "timeWeek": 9955,
-    "timeMonth": 5713,
+    "timeMonth": 5787,
     "timeYear": 3364,
     "dailyMinutesDown": {
       "2025-12-20": 40,
@@ -624,7 +624,7 @@
     "time": 1816,
     "timeDay": 1177,
     "timeWeek": 1338,
-    "timeMonth": 2195,
+    "timeMonth": 2227,
     "timeYear": 1832,
     "dailyMinutesDown": {
       "2026-09-06": 16,
@@ -649,7 +649,7 @@
     "time": 1577,
     "timeDay": 1418,
     "timeWeek": 1520,
-    "timeMonth": 2128,
+    "timeMonth": 2155,
     "timeYear": 1620,
     "dailyMinutesDown": {
       "2026-02-04": 68,
@@ -675,7 +675,7 @@
     "time": 569,
     "timeDay": 229,
     "timeWeek": 346,
-    "timeMonth": 332,
+    "timeMonth": 338,
     "timeYear": 571,
     "dailyMinutesDown": {
       "2026-11-12": 4
@@ -695,7 +695,7 @@
     "time": 840,
     "timeDay": 634,
     "timeWeek": 742,
-    "timeMonth": 714,
+    "timeMonth": 719,
     "timeYear": 824,
     "dailyMinutesDown": {
       "2026-06-07": 371,
@@ -743,7 +743,7 @@
     "time": 4340,
     "timeDay": 8116,
     "timeWeek": 8461,
-    "timeMonth": 12484,
+    "timeMonth": 12533,
     "timeYear": 4344,
     "dailyMinutesDown": {
       "2026-11-15": 42,
@@ -775,14 +775,14 @@
     "slug": "singapore-website",
     "status": "up",
     "uptime": "96.51%",
-    "uptimeDay": "71.14%",
-    "uptimeWeek": "10.16%",
+    "uptimeDay": "72.30%",
+    "uptimeWeek": "10.33%",
     "uptimeMonth": "56.54%",
     "uptimeYear": "96.37%",
     "time": 2124,
     "timeDay": 5061,
     "timeWeek": 2843,
-    "timeMonth": 3785,
+    "timeMonth": 3833,
     "timeYear": 2135,
     "dailyMinutesDown": {
       "2026-08-31": 29,
@@ -820,7 +820,7 @@
     "time": 1975,
     "timeDay": 1106,
     "timeWeek": 1444,
-    "timeMonth": 5630,
+    "timeMonth": 5711,
     "timeYear": 2001,
     "dailyMinutesDown": {
       "2026-05-31": 33,
@@ -855,7 +855,7 @@
     "time": 988,
     "timeDay": 737,
     "timeWeek": 854,
-    "timeMonth": 833,
+    "timeMonth": 837,
     "timeYear": 990,
     "dailyMinutesDown": {
       "2026-09-14": 801,
@@ -878,7 +878,7 @@
     "time": 1482,
     "timeDay": 1099,
     "timeWeek": 1269,
-    "timeMonth": 1211,
+    "timeMonth": 1216,
     "timeYear": 1492,
     "dailyMinutesDown": {
       "2026-05-16": 21,
@@ -903,7 +903,7 @@
     "time": 212,
     "timeDay": 246,
     "timeWeek": 232,
-    "timeMonth": 132,
+    "timeMonth": 134,
     "timeYear": 213,
     "dailyMinutesDown": {}
   }
