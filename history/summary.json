@@ -528,17 +528,17 @@
     "url": "https://lyrawellbeing.lu",
     "icon": "https://icons.duckduckgo.com/ip3/lyrawellbeing.lu.ico",
     "slug": "luxembourg-website",
-    "status": "degraded",
+    "status": "up",
     "uptime": "94.87%",
-    "uptimeDay": "98.83%",
-    "uptimeWeek": "98.86%",
-    "uptimeMonth": "95.43%",
+    "uptimeDay": "98.42%",
+    "uptimeWeek": "98.80%",
+    "uptimeMonth": "95.41%",
     "uptimeYear": "95.64%",
-    "time": 3594,
-    "timeDay": 17862,
-    "timeWeek": 10168,
-    "timeMonth": 7969,
-    "timeYear": 3622,
+    "time": 3592,
+    "timeDay": 15298,
+    "timeWeek": 9893,
+    "timeMonth": 7883,
+    "timeYear": 3621,
     "dailyMinutesDown": {
       "2026-01-06": 624,
       "2026-01-05": 1440,
@@ -610,7 +610,7 @@
       "2026-12-12": 3,
       "2026-12-19": 4,
       "2026-12-22": 94,
-      "2026-12-24": 17
+      "2026-12-24": 22
     }
   },
   {
