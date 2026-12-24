@@ -128,17 +128,17 @@
     "url": "https://lyrawellbeing.ar",
     "icon": "https://icons.duckduckgo.com/ip3/lyrawellbeing.ar.ico",
     "slug": "argentina-website",
-    "status": "down",
+    "status": "up",
     "uptime": "97.11%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.59%",
-    "uptimeMonth": "64.81%",
+    "uptimeDay": "99.62%",
+    "uptimeWeek": "99.54%",
+    "uptimeMonth": "64.80%",
     "uptimeYear": "96.93%",
     "time": 3383,
-    "timeDay": 1665,
-    "timeWeek": 3941,
-    "timeMonth": 4086,
-    "timeYear": 3380,
+    "timeDay": 2607,
+    "timeWeek": 3970,
+    "timeMonth": 4093,
+    "timeYear": 3381,
     "dailyMinutesDown": {
       "2026-11-12": 65,
       "2026-11-13": 117,
@@ -165,7 +165,7 @@
       "2026-12-19": 5,
       "2026-12-20": 14,
       "2026-12-21": 9,
-      "2026-12-24": 1
+      "2026-12-24": 5
     }
   },
   {
@@ -223,7 +223,7 @@
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "96.35%",
+    "uptimeYear": "96.36%",
     "time": 553,
     "timeDay": 805,
     "timeWeek": 712,
