@@ -279,17 +279,17 @@
     "url": "https://lyrawellbeing.de",
     "icon": "https://icons.duckduckgo.com/ip3/lyrawellbeing.de.ico",
     "slug": "germany-website",
-    "status": "degraded",
+    "status": "up",
     "uptime": "97.74%",
-    "uptimeDay": "99.92%",
-    "uptimeWeek": "99.80%",
+    "uptimeDay": "99.80%",
+    "uptimeWeek": "99.79%",
     "uptimeMonth": "83.16%",
     "uptimeYear": "97.38%",
-    "time": 3403,
-    "timeDay": 30401,
-    "timeWeek": 12739,
-    "timeMonth": 8832,
-    "timeYear": 3524,
+    "time": 3401,
+    "timeDay": 20967,
+    "timeWeek": 11771,
+    "timeMonth": 8688,
+    "timeYear": 3522,
     "dailyMinutesDown": {
       "2026-01-29": 20,
       "2026-02-05": 20,
@@ -346,7 +346,7 @@
       "2026-12-20": 7,
       "2026-12-25": 11,
       "2026-12-26": 8,
-      "2026-12-28": 1
+      "2026-12-28": 3
     }
   },
   {
