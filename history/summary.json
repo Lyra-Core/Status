@@ -132,7 +132,7 @@
     "uptime": "97.15%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "99.89%",
-    "uptimeMonth": "78.94%",
+    "uptimeMonth": "78.95%",
     "uptimeYear": "96.93%",
     "time": 3384,
     "timeDay": 2782,
@@ -734,17 +734,17 @@
     "url": "https://lyrawellbeing.ch",
     "icon": "https://icons.duckduckgo.com/ip3/lyrawellbeing.ch.ico",
     "slug": "schweiz-website",
-    "status": "down",
+    "status": "up",
     "uptime": "99.09%",
-    "uptimeDay": "99.67%",
-    "uptimeWeek": "99.31%",
+    "uptimeDay": "99.49%",
+    "uptimeWeek": "99.29%",
     "uptimeMonth": "89.36%",
     "uptimeYear": "98.94%",
-    "time": 4572,
-    "timeDay": 31475,
-    "timeWeek": 11470,
-    "timeMonth": 12819,
-    "timeYear": 4453,
+    "time": 4574,
+    "timeDay": 24077,
+    "timeWeek": 11375,
+    "timeMonth": 12796,
+    "timeYear": 4455,
     "dailyMinutesDown": {
       "2026-11-17": 49,
       "2026-11-21": 312,
@@ -774,7 +774,7 @@
       "2026-12-26": 5,
       "2026-12-27": 30,
       "2026-12-28": 6,
-      "2026-12-29": 4
+      "2026-12-29": 7
     }
   },
   {
