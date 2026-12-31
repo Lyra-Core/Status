@@ -732,17 +732,17 @@
     "url": "https://lyrawellbeing.ch",
     "icon": "https://icons.duckduckgo.com/ip3/lyrawellbeing.ch.ico",
     "slug": "schweiz-website",
-    "status": "degraded",
+    "status": "up",
     "uptime": "99.10%",
-    "uptimeDay": "99.88%",
-    "uptimeWeek": "99.32%",
+    "uptimeDay": "99.78%",
+    "uptimeWeek": "99.30%",
     "uptimeMonth": "89.35%",
     "uptimeYear": "98.95%",
-    "time": 4572,
-    "timeDay": 6656,
-    "timeWeek": 11709,
-    "timeMonth": 12717,
-    "timeYear": 4457,
+    "time": 4565,
+    "timeDay": 5413,
+    "timeWeek": 11327,
+    "timeMonth": 12654,
+    "timeYear": 4456,
     "dailyMinutesDown": {
       "2026-11-17": 29,
       "2026-11-21": 312,
@@ -773,7 +773,7 @@
       "2026-12-27": 30,
       "2026-12-28": 6,
       "2026-12-29": 7,
-      "2026-12-31": 2
+      "2026-12-31": 3
     }
   },
   {
