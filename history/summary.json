@@ -132,7 +132,7 @@
     "uptime": "97.17%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "99.94%",
-    "uptimeMonth": "83.50%",
+    "uptimeMonth": "83.51%",
     "uptimeYear": "96.93%",
     "time": 3383,
     "timeDay": 2657,
@@ -683,16 +683,16 @@
     "url": "https://lyrawellbeing.pt",
     "icon": "https://icons.duckduckgo.com/ip3/lyrawellbeing.pt.ico",
     "slug": "portugal-website",
-    "status": "degraded",
+    "status": "up",
     "uptime": "98.70%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "99.98%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.60%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "98.59%",
-    "time": 833,
-    "timeDay": 7168,
-    "timeWeek": 2373,
-    "timeMonth": 1181,
+    "time": 832,
+    "timeDay": 5010,
+    "timeWeek": 2186,
+    "timeMonth": 1166,
     "timeYear": 829,
     "dailyMinutesDown": {
       "2026-06-07": 186,
@@ -724,7 +724,7 @@
       "2026-07-20": 30,
       "2026-07-24": 49,
       "2026-07-29": 77,
-      "2027-01-01": 2
+      "2027-01-01": 6
     }
   },
   {
